@@ -18,18 +18,16 @@
 * [Tools & Technologies](#tools--technologies)
 * [Attack Scenario](#attack-scenario)
 * [Detection & Analysis](#detection--analysis)
-* [MITRE ATTACK Mapping](#mitre-attack-mapping)
+* [MITRE ATT&CK Mapping](#mitre-attck-mapping)
 * [Possible Mitigations](#possible-mitigations)
 * [Let's Connect!](#lets-connect)
 ---
 
 ## Project Overview
 
-In this project, I simulated a realistic endpoint compromise within a controlled lab environment and investigated the attack from a SOC analyst perspective.
+I built this home lab to simulate a **realistic endpoint compromise** and demonstrate how a SOC Analyst can detect and investigate it using **Sysmon** and **Splunk**.
 
-The attack began with reconnaissance of a Windows host from a threat actor, followed by delivery and execution of a malicious payload that established a Meterpreter reverse shell. Using Sysmon telemetry forwarded to Splunk, I identified indicators of compromise, traced process execution chains, correlated malicious activity across multiple events, and uncovered post-exploitation commands executed by the attacker.
-
-This project demonstrates practical experience in threat detection, log analysis, incident investigation, and SIEM-based threat hunting using industry-standard tools.  
+An attacker performed reconnaissance, delivered a trojanized payload, and gained a Meterpreter reverse shell. I successfully detected the full attack chain through log analysis, process correlation, and threat hunting in Splunk. 
 
 ---
 ## Key Findings
@@ -80,14 +78,14 @@ The attack chain included:
 2. Creation of a believable trojanized payload (`Salary_Increment_Letter.pdf.exe`).
 <img src="https://i.imgur.com/3xJSX3w.png">
 
-2. Delivery of the malicious executable payload via Python web server.
+3. Delivery of the malicious executable payload via Python web server.
 <img src="https://i.imgur.com/RUeW2nj.png">
 
-3. Reverse shell establishment via Meterpreter.
+4. Reverse shell establishment via Meterpreter.
 <img src="https://i.imgur.com/lBDH00S.png">
 <img src="https://i.imgur.com/ZFfsPpw.png">
 
-4. Post-exploitation commands on the victim system.
+5. Post-exploitation commands on the victim system.
 <img src="https://i.imgur.com/DT44Kui.png">
 <img alt="Post-Exploitation_Command_(2)" src="https://github.com/user-attachments/assets/37038fc2-46b5-4e30-82a9-935e5f6ccc33" />
 <img src="https://i.imgur.com/7Oipibb.png">
@@ -167,7 +165,7 @@ The investigation uncovered post-exploitation enumeration activity through comma
 > These commands confirmed successful command execution and post-exploitation enumeration activity on the compromised endpoint.
 
 ---
-## MITRE ATTACK Mapping
+## MITRE ATT&CK Mapping
 
 | ATT&CK Technique | ID |
 |------------------|----|
@@ -192,5 +190,5 @@ The investigation uncovered post-exploitation enumeration activity through comma
 * [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/NephilimSec) 
 * [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nephilimsec200@gmail.com)
 
-**Last updated:** March 2026  
+**Last updated:** June 2026
 **License:** [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)&nbsp;
